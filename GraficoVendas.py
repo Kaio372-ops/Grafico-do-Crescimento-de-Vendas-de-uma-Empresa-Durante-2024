@@ -14,7 +14,7 @@ def carregar_vendas():
 with st.container():
     st.title("Crescimento das Vendas de uma Empresa ao Longo do Ano de 2024")
     st.subheader("Um projeto feito por: Kaio372-ops")
-    st.write("Nota: Os dados são de uma empresa fictícia, então não leve esses dados como verdadeiros e pode haver coisas pouco realistas nesse gráfico.")
+    st.write("Nota: Os dados são de uma empresa fictícia, então não leve esses dados como verdadeiros e pode haver dados pouco realistas nesse gráfico.")
 
 with st.container():
     st.write("---")
